@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Image Gallery — CodeAlpha Task</title>
+    <link rel="stylesheet" href="IMG Gallery.css">
+</head>
+<body>
+
+    <h1 class="title">✨ Advanced Image Gallery — CodeAlpha Task ✨</h1>
+
+    <!-- Search Bar -->
+    <input type="text" id="searchInput" placeholder="Search images..." onkeyup="applySearch()">
+
+    <!-- Category Buttons -->
+    <div class="categories">
+        <button onclick="filterCategory('all')">All</button>
+        <button onclick="filterCategory('nature')">Nature</button>
+        <button onclick="filterCategory('animals')">Animals</button>
+        <button onclick="filterCategory('travel')">Travel</button>
+        <button onclick="filterCategory('flowers')">Flowers</button>
+    </div>
+
+    <!-- Filters -->
+    <div class="effects">
+        <label>Brightness:</label>
+        <input type="range" min="50" max="150" value="100" id="brightness" oninput="applyFilters()">
+
+        <label>Grayscale:</label>
+        <input type="range" min="0" max="100" value="0" id="grayscale" oninput="applyFilters()">
+
+        <label>Blur:</label>
+        <input type="range" min="0" max="5" value="0" id="blur" oninput="applyFilters()">
+    </div>
+
+    <!-- IMAGE GALLERY -->
+    <div class="gallery" id="gallery">
+
+        <!-- Nature -->
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/40/24/e7/mirik-lake.jpg?w=1200&h=-1&s=1" class="nature" alt="lake">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROzFeaf7UTr4kdIMMPg8e5f4nBjOQH8Noc2Q&s" class="nature" alt="mountain">
+
+        <!-- Animals -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN2z0ERwXQUqH29urPuzWueLXKhJAY6SMyAA&s" class="animals" alt="dog">
+        <img src="https://images.stockcake.com/public/1/7/e/17e62d84-37f3-42b2-af37-c08c7beba06b_large/puppy-with-toy-stockcake.jpg" class="animals" alt="puppy">
+
+        <!-- Travel -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Sydney_Harbour_Bridge-16_October_2025.jpg/1200px-Sydney_Harbour_Bridge-16_October_2025.jpg" class="travel" alt="bridge">
+        <img src="https://www.americanrivers.org/wp-content/uploads/2022/08/Untitled-design-43-2-1024x576.png" class="travel" alt="waterfall">
+
+        <!-- Flowers -->
+        <img src="https://png.pngtree.com/thumb_back/fh260/background/20230929/pngtree-purple-flowers-growing-in-a-garden-image_13328939.jpg" class="flowers" alt="purple flower">
+        <img src="https://bloomsland.com.au/cdn/shop/articles/rose-meaning_b9a1bd31-488e-4961-8268-d8d109bb2f33.jpg?v=1717506684" class="flowers" alt="rose">
+        <img src="https://housing.com/news/wp-content/uploads/2023/03/Beautiful-pink-flowers-you-can-grow-in-your-garden-f.jpg" class="flowers" alt="pink flower">
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox">
+        <span class="close" onclick="closeLightbox()">&times;</span>
+        <img class="lightbox-img" id="lightbox-img">
+        <button class="prev" onclick="changeImage(-1)">❮</button>
+        <button class="next" onclick="changeImage(1)">❯</button>
+    </div>
+
+    <script src="IMG Gallery.js"></script>
+</body>
+</html>
+
+
+   
+
+
+
+
+
+
+
+
+
